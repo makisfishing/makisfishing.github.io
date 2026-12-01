@@ -1,0 +1,39 @@
+{
+  "atualizado": "2026-12-01",
+  "produtos": [
+    {
+      "sku": "SH15062676",
+      "slug": "carretilha-zaire-silver",
+      "nome": "Carretilha Zaire Silver",
+      "marca": "Makis Fishing",
+      "categoria": "Carretilhas",
+      "destaque": "Drag 9 kg · Recolhimento 7.2:1",
+      "imagens": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-824g0-mpjnstxbh2wx83",
+        "https://down-br.img.susercontent.com/file/sg-11134201-824hi-mpjnsuummkn44b",
+        "https://down-br.img.susercontent.com/file/sg-11134201-824i6-mpjnsvn9c7wr42"
+      ],
+      "canais": {
+        "shopee": { "url": "https://shopee.com.br/product/351948631/56312330638", "preco": 163.90, "de": 239.99 },
+        "tiktok": { "url": "https://www.tiktok.com/view/product/1737354707024774781", "preco": 144.99, "de": 189.99 }
+      }
+    },
+    {
+      "sku": "ML05112614",
+      "slug": "kit-pega-tucunare-nigra",
+      "nome": "Kit Pega Tucunaré",
+      "marca": "Makis Fishing",
+      "categoria": "Kits",
+      "destaque": "Vara carbono 17 lb + Carretilha Nigra + Isca",
+      "imagens": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-8259i-mveqlfhsr4li73",
+        "https://down-br.img.susercontent.com/file/sg-11134201-825b6-mveqlg960aoaba",
+        "https://down-br.img.susercontent.com/file/sg-11134201-825b0-mveqlgx0gcnc91"
+      ],
+      "canais": {
+        "mercadolivre": { "url": "https://produto.mercadolivre.com.br/MLB-5517007209", "preco": 249.90 },
+        "shopee": { "url": "https://shopee.com.br/product/351948631/57321458352", "preco": 254.99 }
+      }
+    }
+  ]
+}

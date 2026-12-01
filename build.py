@@ -5,8 +5,8 @@ import json, html, os, shutil
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://makisfishing.github.io"
-ORDEM = ["mercadolivre", "shopee", "magalu", "tiktok"]
-NOMES = {"mercadolivre": "Mercado Livre", "shopee": "Shopee", "magalu": "Magalu", "tiktok": "TikTok Shop"}
+ORDEM = ["mercadolivre", "shopee", "magalu", "tiktok", "site"]
+NOMES = {"mercadolivre": "Mercado Livre", "shopee": "Shopee", "magalu": "Magalu", "tiktok": "TikTok Shop", "site": "Site Makis Fishing"}
 MARCA = "Makis Fishing"
 
 def brl(v):
@@ -37,7 +37,10 @@ def botoes(p):
     out = []
     for c, d in canais(p):
         de = f"<s>{brl(d['de'])}</s>" if d.get("de") else ""
-        out.append(f'<a class="btn b-{c}" href="{e(d["url"])}" target="_blank" rel="noopener" '
+        url = d["url"]
+        if c == "site":
+            url += ("&" if "?" in url else "?") + f"utm_source=vitrine&utm_medium=instagram&utm_campaign={p['slug']}"
+        out.append(f'<a class="btn b-{c}" href="{e(url)}" target="_blank" rel="noopener" '
                    f'data-canal="{c}" data-sku="{e(p["sku"])}">{NOMES[c]}<span class="pr">{de}{brl(d["preco"])}</span></a>')
     return '<div class="btns">' + "".join(out) + "</div>"
 

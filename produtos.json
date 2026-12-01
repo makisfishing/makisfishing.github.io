@@ -14,8 +14,21 @@
         "https://down-br.img.susercontent.com/file/sg-11134201-824i6-mpjnsvn9c7wr42"
       ],
       "canais": {
-        "shopee": { "url": "https://shopee.com.br/product/351948631/56312330638", "preco": 163.90, "de": 239.99 },
-        "tiktok": { "url": "https://www.tiktok.com/view/product/1737354707024774781", "preco": 144.99, "de": 189.99 }
+        "shopee": {
+          "url": "https://shopee.com.br/product/351948631/56312330638",
+          "preco": 163.9,
+          "de": 239.99
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/view/product/1737354707024774781",
+          "preco": 144.99,
+          "de": 189.99
+        },
+        "site": {
+          "url": "https://www.makisfishing.com.br/produtos/carretilha-lancamento-zaire-silver-makis-fishing-drag-9kg/",
+          "preco": 169.9,
+          "de": 219.9
+        }
       }
     },
     {
@@ -31,8 +44,14 @@
         "https://down-br.img.susercontent.com/file/sg-11134201-825b0-mveqlgx0gcnc91"
       ],
       "canais": {
-        "mercadolivre": { "url": "https://produto.mercadolivre.com.br/MLB-5517007209", "preco": 249.90 },
-        "shopee": { "url": "https://shopee.com.br/product/351948631/57321458352", "preco": 254.99 }
+        "mercadolivre": {
+          "url": "https://produto.mercadolivre.com.br/MLB-5517007209",
+          "preco": 249.9
+        },
+        "shopee": {
+          "url": "https://shopee.com.br/product/351948631/57321458352",
+          "preco": 254.99
+        }
       }
     }
   ]

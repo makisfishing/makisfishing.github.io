@@ -45,3 +45,4 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;paddi
 .galeria::-webkit-scrollbar{display:none}
 .galeria img{flex:none;width:86%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:14px;scroll-snap-align:center}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:20px 0 30px}
+.b-site{background:#1fb6ff;color:#001522}

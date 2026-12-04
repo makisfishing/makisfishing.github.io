@@ -1,94 +1,138 @@
 {
-  "atualizado": "2026-12-04",
-  "produtos": [
-    {
-      "sku": "ML07032502",
-      "slug": "carretilha-black-pira-400",
-      "nome": "Carretilha Black Pira 400",
-      "marca": "Kawana",
-      "categoria": "Carretilhas",
-      "destaque": "Drag 18 kg · 11 rolamentos · 7.1:1",
-      "imagens": [
-        "https://makisfishing.github.io/media/ref/black-pira-400-a.png",
-        "https://makisfishing.github.io/media/ref/black-pira-400-b.png"
-      ],
-      "canais": {
-        "mercadolivre": {
-          "url": "https://produto.mercadolivre.com.br/MLB-6623999202",
-          "preco": 234.0
-        },
-        "shopee": {
-          "url": "https://shopee.com.br/product/351948631/27828788607",
-          "preco": 241.04,
-          "de": 253.72
-        },
-        "magalu": {
-          "url": "https://www.magazineluiza.com.br/carretilha-black-pira-400/p/faeh4fj68c/aa/aaaa/?seller_id=makismagazine",
-          "preco": 269.88,
-          "de": 309.99
-        }
-      }
+ "atualizado": "2026-12-04",
+ "produtos": [
+  {
+   "sku": "ML07032502",
+   "slug": "carretilha-black-pira-400",
+   "nome": "Carretilha Black Pira 400",
+   "marca": "Kawana",
+   "categoria": "Carretilhas",
+   "destaque": "Drag 18 kg · 11 rolamentos · 7.1:1",
+   "imagens": [
+    "https://makisfishing.github.io/media/ref/black-pira-400-a.png",
+    "https://makisfishing.github.io/media/ref/black-pira-400-b.png"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-6623999202",
+     "preco": 234.0
     },
-    {
-      "sku": "SH15062676",
-      "slug": "carretilha-zaire-silver",
-      "nome": "Carretilha Zaire Silver",
-      "marca": "Makis Fishing",
-      "categoria": "Carretilhas",
-      "destaque": "Drag 9 kg · Recolhimento 7.2:1",
-      "imagens": [
-        "https://down-br.img.susercontent.com/file/sg-11134201-824g0-mpjnstxbh2wx83",
-        "https://down-br.img.susercontent.com/file/sg-11134201-824hi-mpjnsuummkn44b",
-        "https://down-br.img.susercontent.com/file/sg-11134201-824i6-mpjnsvn9c7wr42"
-      ],
-      "canais": {
-        "shopee": {
-          "url": "https://shopee.com.br/product/351948631/56312330638",
-          "preco": 163.9,
-          "de": 239.99
-        },
-        "tiktok": {
-          "url": "https://www.tiktok.com/view/product/1737354707024774781",
-          "preco": 144.99,
-          "de": 189.99
-        },
-        "site": {
-          "url": "https://www.makisfishing.com.br/produtos/carretilha-lancamento-zaire-silver-makis-fishing-drag-9kg/",
-          "preco": 169.9,
-          "de": 219.9
-        },
-        "magalu": {
-          "url": "https://www.magazineluiza.com.br/carretilha-zaire-silver/p/eg74kfhcg1/aa/aaaa/?seller_id=makismagazine",
-          "preco": 189.88
-        }
-      }
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/27828788607",
+     "preco": 241.04,
+     "de": 253.72
     },
-    {
-      "sku": "ML05112614",
-      "slug": "kit-pega-tucunare-nigra",
-      "nome": "Kit Pega Tucunaré",
-      "marca": "Makis Fishing",
-      "categoria": "Kits",
-      "destaque": "Vara carbono 17 lb + Carretilha Nigra + Isca",
-      "imagens": [
-        "https://down-br.img.susercontent.com/file/sg-11134201-8259i-mveqlfhsr4li73",
-        "https://down-br.img.susercontent.com/file/sg-11134201-825b6-mveqlg960aoaba",
-        "https://down-br.img.susercontent.com/file/sg-11134201-825b0-mveqlgx0gcnc91"
-      ],
-      "canais": {
-        "mercadolivre": {
-          "url": "https://produto.mercadolivre.com.br/MLB-5517007209",
-          "preco": 249.9
-        },
-        "shopee": {
-          "url": "https://shopee.com.br/product/351948631/57321458352",
-          "preco": 254.99
-        },
-        "magalu": {
-          "url": "https://www.magazineluiza.com.br/kit-pega-tucunare/p/akhd65eajd/aa/aaaa/?seller_id=makismagazine",
-          "preco": 249.88
-        }
-      }
+    "magalu": {
+     "url": "https://www.magazineluiza.com.br/carretilha-black-pira-400/p/faeh4fj68c/aa/aaaa/?seller_id=makismagazine",
+     "preco": 269.88,
+     "de": 309.99
     }
-  ]
+   }
+  },
+  {
+   "sku": "SH15062676",
+   "slug": "carretilha-zaire-silver",
+   "nome": "Carretilha Zaire Silver",
+   "marca": "Makis Fishing",
+   "categoria": "Carretilhas",
+   "destaque": "Drag 9 kg · Recolhimento 7.2:1",
+   "imagens": [
+    "https://down-br.img.susercontent.com/file/sg-11134201-824g0-mpjnstxbh2wx83",
+    "https://down-br.img.susercontent.com/file/sg-11134201-824hi-mpjnsuummkn44b",
+    "https://down-br.img.susercontent.com/file/sg-11134201-824i6-mpjnsvn9c7wr42"
+   ],
+   "canais": {
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/56312330638",
+     "preco": 163.9,
+     "de": 239.99
+    },
+    "tiktok": {
+     "url": "https://www.tiktok.com/view/product/1737354707024774781",
+     "preco": 144.99,
+     "de": 189.99
+    },
+    "site": {
+     "url": "https://www.makisfishing.com.br/produtos/carretilha-lancamento-zaire-silver-makis-fishing-drag-9kg/",
+     "preco": 169.9,
+     "de": 219.9
+    },
+    "magalu": {
+     "url": "https://www.magazineluiza.com.br/carretilha-zaire-silver/p/eg74kfhcg1/aa/aaaa/?seller_id=makismagazine",
+     "preco": 189.88
+    }
+   }
+  },
+  {
+   "sku": "ML05112614",
+   "slug": "kit-pega-tucunare-nigra",
+   "nome": "Kit Pega Tucunaré",
+   "marca": "Makis Fishing",
+   "categoria": "Kits",
+   "destaque": "Vara carbono 17 lb + Carretilha Nigra + Isca",
+   "imagens": [
+    "https://down-br.img.susercontent.com/file/sg-11134201-8259i-mveqlfhsr4li73",
+    "https://down-br.img.susercontent.com/file/sg-11134201-825b6-mveqlg960aoaba",
+    "https://down-br.img.susercontent.com/file/sg-11134201-825b0-mveqlgx0gcnc91"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-5517007209",
+     "preco": 249.9
+    },
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/57321458352",
+     "preco": 254.99
+    },
+    "magalu": {
+     "url": "https://www.magazineluiza.com.br/kit-pega-tucunare/p/akhd65eajd/aa/aaaa/?seller_id=makismagazine",
+     "preco": 249.88
+    }
+   }
+  },
+  {
+   "sku": "ML09102639",
+   "slug": "carretilha-nigra",
+   "nome": "Carretilha Nigra",
+   "marca": "Makis Fishing",
+   "categoria": "Carretilhas",
+   "destaque": "Drag 4 kg · 3 rolamentos · 5.3:1",
+   "imagens": [
+    "https://makisfishing.github.io/media/ref/carretilha-nigra-a.jpg"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-5390997419",
+     "preco": 129.9
+    },
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/41985165874",
+     "preco": 124.9,
+     "de": 139.99
+    }
+   }
+  },
+  {
+   "sku": "ML08102631",
+   "slug": "carretilha-sense",
+   "nome": "Carretilha Sense",
+   "marca": "Makis Fishing",
+   "categoria": "Carretilhas",
+   "destaque": "10 rolamentos · perfil baixo · carretel alumínio",
+   "imagens": [
+    "https://makisfishing.github.io/media/ref/carretilha-sense-a.jpg"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-7776926176",
+     "preco": 199.9
+    },
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/44919005073",
+     "preco": 189.9,
+     "de": 209.99
+    }
+   }
+  }
+ ]
 }

@@ -1,6 +1,34 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-04",
   "produtos": [
+    {
+      "sku": "ML07032502",
+      "slug": "carretilha-black-pira-400",
+      "nome": "Carretilha Black Pira 400",
+      "marca": "Kawana",
+      "categoria": "Carretilhas",
+      "destaque": "Drag 18 kg · 11 rolamentos · 7.1:1",
+      "imagens": [
+        "https://makisfishing.github.io/media/ref/black-pira-400-a.png",
+        "https://makisfishing.github.io/media/ref/black-pira-400-b.png"
+      ],
+      "canais": {
+        "mercadolivre": {
+          "url": "https://produto.mercadolivre.com.br/MLB-6623999202",
+          "preco": 234.0
+        },
+        "shopee": {
+          "url": "https://shopee.com.br/product/351948631/27828788607",
+          "preco": 241.04,
+          "de": 253.72
+        },
+        "magalu": {
+          "url": "https://www.magazineluiza.com.br/carretilha-black-pira-400/p/faeh4fj68c/aa/aaaa/?seller_id=makismagazine",
+          "preco": 269.88,
+          "de": 309.99
+        }
+      }
+    },
     {
       "sku": "SH15062676",
       "slug": "carretilha-zaire-silver",

@@ -109,6 +109,16 @@
      "url": "https://shopee.com.br/product/351948631/41985165874",
      "preco": 124.9,
      "de": 139.99
+    },
+    "tiktok": {
+     "url": "https://www.tiktok.com/view/product/1738028711005554301",
+     "preco": 107.99,
+     "de": 179.99
+    },
+    "site": {
+     "url": "https://www.makisfishing.com.br/produtos/carretilha-nigra-drag-4kg-carretel-aluminio-freio-magnetico/?utm_source=vitrine&utm_medium=instagram&utm_campaign=carretilha-nigra",
+     "preco": 129.9,
+     "de": 169.9
     }
    }
   },
@@ -131,6 +141,16 @@
      "url": "https://shopee.com.br/product/351948631/44919005073",
      "preco": 189.9,
      "de": 209.99
+    },
+    "tiktok": {
+     "url": "https://www.tiktok.com/view/product/1737914045148464765",
+     "preco": 179.99,
+     "de": 229.9
+    },
+    "site": {
+     "url": "https://www.makisfishing.com.br/produtos/carretilha-sense-10-rolamento-pesca-leve-excelente-arremesso/?utm_source=vitrine&utm_medium=instagram&utm_campaign=carretilha-sense",
+     "preco": 199.9,
+     "de": 249.99
     }
    }
   }

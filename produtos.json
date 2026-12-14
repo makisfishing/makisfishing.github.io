@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-14",
  "produtos": [
   {
    "sku": "ML07032502",
@@ -159,6 +159,44 @@
      "url": "https://www.makisfishing.com.br/produtos/carretilha-sense-10-rolamento-pesca-leve-excelente-arremesso/?utm_source=vitrine&utm_medium=instagram&utm_campaign=carretilha-sense",
      "preco": 199.9,
      "de": 249.99
+    }
+   }
+  },
+  {
+   "sku": "ML21082662",
+   "slug": "carretilha-calista",
+   "nome": "Carretilha BG Calista",
+   "marca": "Makis Fishing",
+   "categoria": "Carretilhas",
+   "destaque": "Drag 15 kg · 11 rolamentos · 7.3:1",
+   "imagens": [
+    "https://down-br.img.susercontent.com/file/sg-11134201-82589-ms68tk1p5t6va7",
+    "https://down-br.img.susercontent.com/file/br-11134207-820m0-ms9rlh2xhslh92",
+    "https://down-br.img.susercontent.com/file/br-11134207-820ld-ms9rlh2xj75x13"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-5108611435",
+     "preco": 379.9
+    },
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/46016456886",
+     "preco": 289.9,
+     "de": 379.9
+    },
+    "magalu": {
+     "url": "https://www.magazineluiza.com.br/carretilha-bg-calista-pesca-11-rolamento-drag-15kg-by-maruri/p/gh096khjgd/aa/aaaa/?seller_id=makismagazine",
+     "preco": 379.88
+    },
+    "tiktok": {
+     "url": "https://www.tiktok.com/view/product/1737155235664266877",
+     "preco": 299.99,
+     "de": 399.9
+    },
+    "site": {
+     "url": "https://www.makisfishing.com.br/produtos/carretilha-bg-calista-pesca-11-rolamento-drag-15kg-by-maruri/",
+     "preco": 341.9,
+     "de": 399.9
     }
    }
   }

@@ -199,6 +199,39 @@
      "de": 399.9
     }
    }
+  },
+  {
+   "sku": "ML09092622",
+   "slug": "camisa-indio-caveira-capuz",
+   "nome": "Camisa Indio Caveira com Capuz",
+   "marca": "Makis Fishing",
+   "categoria": "Camisas",
+   "destaque": "Proteção UV 50+ · Capuz · Punho luva",
+   "imagens": [
+    "https://dcdn-us.mitiendanube.com/stores/007/133/074/products/11971acbaaa95c1346605dfee9a8492c-c757062ada3ab3b96a17890407203781-1024-1024.webp",
+    "https://dcdn-us.mitiendanube.com/stores/007/133/074/products/93b253cfcf2ff40201755dabd52f515d-1debc1127c5381dec517890407219411-1024-1024.webp",
+    "https://dcdn-us.mitiendanube.com/stores/007/133/074/products/6e526eacee6cf33e916d76470a244cb8-5d54d98d5dd624273917890407233240-1024-1024.webp"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-7618780984",
+     "preco": 89.88
+    },
+    "magalu": {
+     "url": "https://www.magazineluiza.com.br/camisa-indio-caveira-capuz/p/ja5b44dc50/aa/aaaa/?seller_id=makismagazine",
+     "preco": 99.88
+    },
+    "tiktok": {
+     "url": "https://www.tiktok.com/view/product/1737450483556255357",
+     "preco": 78.98,
+     "de": 89.88
+    },
+    "site": {
+     "url": "https://www.makisfishing.com.br/produtos/camisa-indio-caveira-protecao-uv-50-capuz-e-punho-luva-makis/?utm_source=vitrine&utm_medium=instagram&utm_campaign=camisa-indio-caveira-capuz",
+     "preco": 77.98,
+     "de": 89.88
+    }
+   }
   }
  ]
 }

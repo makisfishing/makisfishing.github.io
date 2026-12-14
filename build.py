@@ -65,7 +65,7 @@ def lista(prods, titulo, desc, url, prefixo, rodape=""):
     cats = sorted({p["categoria"] for p in prods})
     bts = '<button class="on" data-cat="">Todos</button>' + "".join(f'<button data-cat="{e(c)}">{e(c)}</button>' for c in cats)
     img = prods[0]["imagens"][0] if prods else ""
-    corpo = (f'<div class="busca"><input id="q" type="search" placeholder="Buscar produto (ex.: Zaire, Nigra, kit)" autocomplete="off"></div>'
+    corpo = (f'<div class="busca"><input id="q" type="search" placeholder="Buscar produto (ex.: Zaire, camisa, kit)" autocomplete="off"></div>'
              f'<nav class="cats">{bts}</nav><section class="grid">{"".join(card(p, prefixo) for p in prods)}</section>'
              f'<p id="vazio" class="vazio" style="display:none">Nenhum produto encontrado.</p>{rodape}{FILTRO_JS}')
     return head(titulo, desc, img, url, prefixo) + corpo + FOOT
@@ -86,7 +86,7 @@ def main():
     prods = [p for p in dados["produtos"] if canais(p)]
     w = lambda rel, s: (os.makedirs(os.path.dirname(os.path.join(BASE, rel)) or BASE, exist_ok=True),
                         open(os.path.join(BASE, rel), "w", encoding="utf-8").write(s))
-    w("index.html", lista(prods, "Makis Fishing | Vitrine de pesca", "Carretilhas, varas, molinetes e kits. Compre no Mercado Livre, Shopee, Magalu ou TikTok Shop.", SITE + "/", ""))
+    w("index.html", lista(prods, "Makis Fishing | Vitrine de pesca", "Camisas, carretilhas, varas, molinetes e kits. Compre no Mercado Livre, Shopee, Magalu ou TikTok Shop.", SITE + "/", ""))
     marca = [p for p in prods if p["marca"] == MARCA]
     w("marca/index.html", lista(marca, "Makis Fishing | Linha oficial", "Produtos da marca Makis Fishing.", SITE + "/marca/", "../",
                                 '<a class="mais" href="../">Ver mais produtos de pesca →</a>'))

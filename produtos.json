@@ -232,6 +232,34 @@
      "de": 89.88
     }
    }
+  },
+  {
+   "sku": "ML19092424",
+   "slug": "carretilha-tigon-bg-300",
+   "nome": "Carretilha Tigon BG 300",
+   "marca": "Kawana",
+   "categoria": "Carretilhas",
+   "destaque": "Drag 13,6 kg · 11 rolamentos · Chassi em carbono",
+   "imagens": [
+    "https://makisfishing.github.io/media/ref/tigon-bg-300-a.jpg",
+    "https://makisfishing.github.io/media/ref/tigon-bg-300-b.jpg",
+    "https://makisfishing.github.io/media/ref/tigon-bg-300-c.jpg"
+   ],
+   "canais": {
+    "mercadolivre": {
+     "url": "https://produto.mercadolivre.com.br/MLB-4199656609",
+     "preco": 179.0
+    },
+    "shopee": {
+     "url": "https://shopee.com.br/product/351948631/41455696739",
+     "preco": 175.75,
+     "de": 219.99
+    },
+    "magalu": {
+     "url": "https://www.magazineluiza.com.br/carretilha-tigon-bg-300/p/gf1dh23jdd/aa/aaaa/?seller_id=makismagazine",
+     "preco": 224.88
+    }
+   }
   }
  ]
 }

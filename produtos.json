@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-17",
  "produtos": [
   {
    "sku": "ML07032502",
@@ -138,11 +138,11 @@
    ],
    "canais": {
     "mercadolivre": {
-     "url": "https://produto.mercadolivre.com.br/MLB-7776926176",
+     "url": "https://produto.mercadolivre.com.br/MLB-7776926174",
      "preco": 199.9
     },
     "shopee": {
-     "url": "https://shopee.com.br/product/351948631/44919005073",
+     "url": "https://shopee.com.br/product/351948631/57718979596",
      "preco": 189.9,
      "de": 209.99
     },

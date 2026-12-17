@@ -38,7 +38,7 @@ def botoes(p):
     for c, d in canais(p):
         de = f"<s>{brl(d['de'])}</s>" if d.get("de") else ""
         url = d["url"]
-        if c == "site":
+        if c == "site" and "utm_source=" not in url:
             url += ("&" if "?" in url else "?") + f"utm_source=vitrine&utm_medium=instagram&utm_campaign={p['slug']}"
         out.append(f'<a class="btn b-{c}" href="{e(url)}" target="_blank" rel="noopener" '
                    f'data-canal="{c}" data-sku="{e(p["sku"])}">{NOMES[c]}<span class="pr">{de}{brl(d["preco"])}</span></a>')

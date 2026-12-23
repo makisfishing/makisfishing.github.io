@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-23",
  "produtos": [
   {
    "sku": "ML07032502",
@@ -15,7 +15,7 @@
    "canais": {
     "mercadolivre": {
      "url": "https://produto.mercadolivre.com.br/MLB-6623999202",
-     "preco": 234.0
+     "preco": 239.0
     },
     "shopee": {
      "url": "https://shopee.com.br/product/351948631/27828788607",
@@ -24,7 +24,7 @@
     },
     "magalu": {
      "url": "https://www.magazineluiza.com.br/carretilha-black-pira-400/p/faeh4fj68c/aa/aaaa/?seller_id=makismagazine",
-     "preco": 269.88,
+     "preco": 284.88,
      "de": 309.99
     }
    }
@@ -49,7 +49,7 @@
     },
     "tiktok": {
      "url": "https://www.tiktok.com/view/product/1737354707024774781",
-     "preco": 144.99,
+     "preco": 156.99,
      "de": 189.99
     },
     "site": {
@@ -82,11 +82,12 @@
     },
     "shopee": {
      "url": "https://shopee.com.br/product/351948631/57321458352",
-     "preco": 254.99
+     "preco": 249.99,
+     "de": 254.99
     },
     "magalu": {
      "url": "https://www.magazineluiza.com.br/kit-pega-tucunare/p/akhd65eajd/aa/aaaa/?seller_id=makismagazine",
-     "preco": 249.88
+     "preco": 329.9
     }
    }
   },
@@ -116,7 +117,7 @@
     },
     "tiktok": {
      "url": "https://www.tiktok.com/view/product/1738028711005554301",
-     "preco": 107.99,
+     "preco": 104.99,
      "de": 179.99
     },
     "site": {
@@ -142,7 +143,7 @@
    "canais": {
     "mercadolivre": {
      "url": "https://produto.mercadolivre.com.br/MLB-7776926174",
-     "preco": 199.9
+     "preco": 209.9
     },
     "shopee": {
      "url": "https://shopee.com.br/product/351948631/44919005073",
@@ -179,8 +180,8 @@
    ],
    "canais": {
     "mercadolivre": {
-     "url": "https://www.mercadolivre.com.br/carretilha-pesca-lancamento-calista-makis-by-maruri-drag-15k/up/MLBU4868587079#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=15&type=product&tracking_id=791ced8e-ace3-42ee-87d7-5aa101d28952&overlay_label_capability=not_apply&wid=MLB5108586111&sid=search",
-     "preco": 379.9
+     "url": "https://produto.mercadolivre.com.br/MLB-5108586111",
+     "preco": 299.9
     },
     "shopee": {
      "url": "https://shopee.com.br/product/351948631/46016456886",
@@ -193,8 +194,8 @@
     },
     "tiktok": {
      "url": "https://www.tiktok.com/view/product/1737155235664266877",
-     "preco": 299.99,
-     "de": 399.9
+     "preco": 336.9,
+     "de": 393.9
     },
     "site": {
      "url": "https://www.makisfishing.com.br/produtos/carretilha-bg-calista-pesca-11-rolamento-drag-15kg-by-maruri/",
@@ -251,11 +252,11 @@
    "canais": {
     "mercadolivre": {
      "url": "https://produto.mercadolivre.com.br/MLB-4199656609",
-     "preco": 179.0
+     "preco": 172.0
     },
     "shopee": {
      "url": "https://shopee.com.br/product/351948631/41455696739",
-     "preco": 175.75,
+     "preco": 189.05,
      "de": 219.99
     },
     "magalu": {
